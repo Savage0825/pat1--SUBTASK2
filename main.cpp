@@ -19,7 +19,8 @@ int main()
     cout<<"Enter the second oil temperature reading: ";
     cin>>TEMP_2;
 
-    difference = TEMP_2-TEMP_1;
+    difference = TEMP_2-TEMP_1;//calculate difference between temperature 1 and 2
+
 
     if(difference>50){
         cout<<"Reduce fryer heat before taking the third reading."<<endl;
