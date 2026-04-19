@@ -3,7 +3,7 @@
 
 using namespace std;
 
-// temp
+// temperatures
 int TEMP_1;
 int TEMP_2;
 int TEMP_3;
@@ -21,7 +21,7 @@ int main()
 
     difference = TEMP_2-TEMP_1;//calculate difference between temperature 1 and 2
 
-
+     //Display whether the fryer is ready or not
     if(difference>50){
         cout<<"Reduce fryer heat before taking the third reading."<<endl;
     }
