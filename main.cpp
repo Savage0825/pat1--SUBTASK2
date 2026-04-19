@@ -12,7 +12,7 @@ int difference;
 
 int main()
 {
-    //USER MUST INPUT THE TEMPERATURE
+    //Users can input the temperature reading
     cout<<"Enter the first oil temperature reading: ";
     cin>>TEMP_1;
 
